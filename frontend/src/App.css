@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/*#region App*/
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.title {
+  margin-right: 20px;
+  font-size: 28px;
+}
+
+.btn-update {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 0 0 36px;
+  height: 36px;
+  font-size: 10px;
+  border: 1px solid black;
+  opacity: 0.5;
+  transition-property: opacity;
+  transition: 0.2s;
+}
+.btn-update:hover {
+  border: 1px solid #000000;
+}
+
+.note_list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: -15px -10px 20px -15px;
+}
+
+.notes {
+  flex: 0 0 20%;
+  padding: 15px;
+  max-width: 150px;
+}
+/*#endregion App*/
+
+/*#region Notes*/
+.new-note_title {
+  display: flex;
+  align-items: start;
+  margin-bottom: 10px;
+  margin-right: 20px;
+  font-size: 18px;
+}
+
+.btn-create {
+  position: absolute;
+  border-radius: 20%;
+  opacity: 0.5;
+  bottom: 10%;
+  left: 310px;
+  width: 30px;
+  height: 30px;
+  background-color: #ffffff;
+  color: white;
+  border: solid 1px black;
+  outline: none;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.btn-create::after {
+  position: absolute;
+  content: '\2B9E';
+  font-size: 25px;
+  right: 8px;
+  line-height: 0%;
+  color : rgb(0, 0, 0);
+  transform: translateX(1px);
+}
+
+.btn-create:hover {
+  border: solid 1px black;
+}
+
+.new-note_input {
+  max-width: 350px;
+  width: 100%;
+  padding: 10px;
+  resize: vertical;
+}
+
+.textarea-wrapper {
+  display: flex;
+  position: relative;
+  align-items: start;
+}
+/*#endregion Notes*/
+
+/*#region NoteList*/
+.note {
+  position: relative;
+  padding: 20px;
+  border: 1px solid black;
+}
+
+.note_wrapper {
+  font-size: 14px;
+  text-align: center;
+}
+
+.btn-delete {
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #504f4f;
+  border-radius: 100%;
+  background-color: white;
+  transition-property: border;
+  transition-duration: 0.2s;
+}
+
+.btn-delete:hover {
+  border: 1px solid #000000;
+}
+
+.btn-delete::before,
+.btn-delete::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 2px;
+  background-color: #333333;
+  transition-property: background-color;
+  transition-duration: 0.2s;
+}
+
+.btn-delete::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.btn-delete::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+/*#endregion NoteList*/
